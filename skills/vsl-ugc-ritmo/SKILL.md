@@ -3,7 +3,7 @@ name: vsl-ugc-ritmo
 description: Formato de edição "VSL UGC com ritmo" — vídeo vertical falado, cortes a cada ~1s no gancho, legenda palavra a palavra, números em lilás circulados, letra de mão amarela, figurinhas de meme, prints de prova e tela dividida.
 ---
 
-# Formato VSL UGC com ritmo
+# VSL UGC com ritmo
 
 Estilo de VSL vertical em formato UGC (9:16, vídeo longo de vendas). Este formato define só a **edição**; o conteúdo, o rosto e a marca são sempre os do cliente.
 

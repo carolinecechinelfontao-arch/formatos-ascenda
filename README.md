@@ -107,9 +107,9 @@ Edite o vídeo [nome do arquivo] no formato tela-dividida-depoimento.
 
 [Instruções completas](skills/tela-dividida-depoimento/SKILL.md)
 
-### Formato VSL UGC com ritmo
+### VSL UGC com ritmo
 
-<a href="skills/vsl-ugc-ritmo/exemplo.mp4"><img src="previews/vsl-ugc-ritmo.gif" width="200" alt="Prévia do formato Formato VSL UGC com ritmo"></a>
+<a href="skills/vsl-ugc-ritmo/exemplo.mp4"><img src="previews/vsl-ugc-ritmo.gif" width="200" alt="Prévia do formato VSL UGC com ritmo"></a>
 
 Formato de edição "VSL UGC com ritmo" — vídeo vertical falado, cortes a cada ~1s no gancho, legenda palavra a palavra, números em lilás circulados, letra de mão amarela, figurinhas de meme, prints de prova e tela dividida.
 
