@@ -1,24 +1,25 @@
 ---
 name: tela-verde
-description: Formato "Tela verde" do Ricardo. Você recortado do fundo na parte de baixo da tela, e atrás, em tela cheia, a notícia, o print ou a foto do assunto. Storyboard e prévia antes do final.
+description: Formato "Tela verde" do Ricardo. Você recortado do fundo, pequeno no canto de baixo, comentando o vídeo ou as cenas que passam atrás em tela cheia, com legenda palavra a palavra. Storyboard e prévia antes do final.
 ---
 
 # Tela verde
 
-Para comentar uma notícia, um print, um post ou uma foto. A pessoa aparece na frente, sem o fundo original, e o assunto fica atrás.
+Para reagir e comentar um vídeo, um post ou um assunto (ex.: um erro comum na profissão). 60 a 110 segundos.
 
 ## Como o formato é
 
-- **Pessoa**: recortada do fundo (remoção de fundo por IA, quadro a quadro), na parte de baixo, ocupando cerca de 60% da altura, centralizada.
-- **Fundo**: a imagem ou vídeo do assunto em tela cheia, levemente escurecido (cerca de 20%) para a pessoa e a legenda se destacarem, com zoom bem lento (100% para 108% ao longo do trecho).
-- **Troca de fundo**: quando a pessoa muda de assunto, seguindo a lista "trecho do roteiro -> arquivo" que ela mandar. Troca com corte seco.
-- **Legenda**: palavra por palavra no meio da tela, letra grossa branca com contorno escuro; palavras importantes em amarelo.
+- **Abertura (0 a 10 s)**: atrás, o vídeo ou print comentado em tela cheia, com o título original visível se for um print de outra rede. A pessoa aparece **recortada do fundo** no canto inferior esquerdo, ocupando cerca de 40% da altura e metade da largura, falando para a câmera.
+- **Comentário**: o fundo troca para as cenas que provam o que a pessoa diz (b-roll do procedimento, close do problema, do resultado), um corte a cada 4 a 5 segundos. A pessoa fica sempre no mesmo canto e no mesmo tamanho.
+- **Legenda**: palavra por palavra, branca em negrito com contorno preto, no meio da metade de baixo, à direita da pessoa. Palavras-chave podem ficar maiores.
+- **Fecho**: uma palavra-chave grande (ex.: o nome do produto ou da técnica) em branco no último segundo.
+- Fundo levemente escurecido (cerca de 15%) para a legenda e a pessoa se destacarem.
 - Final 1080x1920, sem música.
 
 ## O que pedir para a pessoa
 
-- Vídeo gravado com fundo liso e boa luz (ajuda o recorte).
-- Lista de imagens: qual arquivo entra em cada trecho.
+- Take falando, gravado com fundo liso e boa luz (ajuda o recorte).
+- O vídeo ou print que vai comentar e a lista "trecho -> cena de fundo".
 
 ## Fluxo obrigatório (vale para todo formato)
 

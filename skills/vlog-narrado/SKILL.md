@@ -1,26 +1,27 @@
 ---
 name: vlog-narrado
-description: Formato "Vlog narrado" do Ricardo. A narração conduz o vídeo e cenas curtas do dia passam por cima, mudas; quando a pessoa fala para a câmera, o som dela volta. Storyboard e prévia antes do final.
+description: Formato "Vlog" do Ricardo. Um dia ou uma viagem contados pela sua narração, com cenas curtas trocando a cada 1 a 2 segundos, título grande do lugar com figurinha, legenda mínima de uma palavra e imagens de piada no meio. Storyboard e prévia antes do final.
 ---
 
-# Vlog narrado
+# Vlog
 
-Para contar um dia, uma viagem ou um processo com a voz por cima das cenas.
+Para contar um dia, uma viagem ou um passeio de compras de 60 a 75 segundos com a voz por cima das cenas. Leve, rápido e com humor.
 
 ## Como o formato é
 
-- **Guia**: a narração (áudio ou vídeo) define o tempo do vídeo inteiro.
-- **Cenas**: da pasta indicada, na ordem do roteiro. Cada uma dura de 1 a 3 segundos, cortada no ritmo da fala, com zoom lento (100% para 106%).
-- **Som das cenas**: mudo enquanto a pessoa narra em OFF. Nos trechos de CÂMERA, o áudio da própria fala volta.
-- **Gancho**: nos 3 primeiros segundos, a frase do gancho escrita na tela, grande.
-- **Legenda**: palavra por palavra, letra grossa e arredondada, destaques em amarelo claro.
-- Efeito sonoro só nas palavras que a pessoa indicar. Sem música.
-- Final 1080x1920.
+- **Guia**: a narração em off define o tempo do vídeo. As cenas por baixo ficam mudas; quando a pessoa fala para a câmera, o som dela volta.
+- **Ritmo**: uma cena a cada 1 a 2 segundos, seguindo a fala. Misturar planos da pessoa (espelho, corredor, loja, carro) com detalhes (produto, rua, prateleira, mala).
+- **Título do lugar (0 a 3 s)**: nome da cidade ou do lugar em letras grandes, arredondadas, numa cor só (ex.: rosa claro), em duas linhas no topo e na parte de baixo, com uma figurinha simples (ex.: coração) no meio.
+- **Legenda mínima**: uma palavra por vez, pequena, branca, minúscula, com sombra, no centro da tela. Só para acompanhar, sem chamar atenção.
+- **Imagens de piada**: quando a narração faz uma brincadeira ou referência, entra por 1 segundo uma foto em tela cheia que ilustra a piada (sempre uma imagem que a pessoa tenha direito de usar).
+- **Compras e produtos**: ao citar um produto, mostrar o produto na mão ou na prateleira no mesmo instante.
+- **Fim**: a última cena volta para a pessoa e corta seco, sem cartela.
+- Final 1080x1920. Sem música (trilha entra pelo Instagram).
 
 ## O que pedir para a pessoa
 
-- Roteiro marcado com OFF e CÂMERA.
-- Pasta das cenas e o arquivo da narração.
+- Narração (áudio ou vídeo) e roteiro marcado com OFF e CÂMERA.
+- Pasta das cenas, nome do lugar para o título e as piadas que querem imagem.
 
 ## Fluxo obrigatório (vale para todo formato)
 

@@ -1,20 +1,24 @@
 ---
 name: tela-dividida
-description: Formato "Tela dividida" do Ricardo. Metade de cima com a notícia, print ou outro vídeo; metade de baixo com você comentando; legenda sobre a linha do meio. Storyboard e prévia antes do final.
+description: Formato "Tela dividida" do Ricardo. Close da demonstração na metade de cima e você explicando na metade de baixo, com título serifado em itálico no começo e quase nada de texto. Storyboard e prévia antes do final.
 ---
 
 # Tela dividida
 
-Para reagir ou comentar um conteúdo mostrando os dois ao mesmo tempo.
+Para ensinar uma técnica mostrando as mãos e o rosto ao mesmo tempo. 40 a 60 segundos, visual limpo e elegante.
 
 ## Como o formato é
 
-- **Metade de cima** (960 px): o conteúdo comentado (notícia, print ou vídeo), preenchendo a metade, com zoom bem lento. Se houver vários, troca quando a pessoa muda de assunto, seguindo a lista "trecho -> arquivo".
-- **Metade de baixo** (960 px): a pessoa falando, rosto centralizado, metade preenchida (sem barras pretas; recortar o vídeo para caber).
-- **Divisória**: linha fina clara entre as metades.
-- **Legenda**: palavra por palavra em cima da linha do meio, letra grossa branca com contorno escuro; palavras importantes em amarelo.
-- Se o conteúdo de cima for vídeo com som, ele fica mudo enquanto a pessoa fala, salvo pedido.
+- **Metade de cima** (960 px): close bem fechado da demonstração (mãos, ferramenta, detalhe do resultado), trocando a cada 2 a 3 segundos conforme a explicação. Sem som.
+- **Metade de baixo** (960 px): a pessoa falando para a câmera, enquadrada do peito para cima, num fundo bonito e fixo.
+- **Divisão**: reta, sem linha nem moldura.
+- **Título (0 a 3 s)**: o tema da aula em letra **serifada itálica**, branca, pequena, em duas linhas, sobre a linha da divisão (ex.: "Como fazer [técnica]").
+- **Texto**: sem legenda corrida. Só palavras-chave entre aspas, em serifada itálica branca, quando a pessoa fala um termo importante.
 - Final 1080x1920, sem música.
+
+## O que pedir para a pessoa
+
+- Take falando e takes de demonstração em close, na mesma ordem da explicação.
 
 ## Fluxo obrigatório (vale para todo formato)
 
