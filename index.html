@@ -1,0 +1,64 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Formatos Ascenda</title>
+<style>
+:root{--bg:#fbf7f4;--ink:#231c1a;--mut:#7a6d68;--acc:#7a1f2b;--card:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{padding:48px 20px 24px;text-align:center}h1{font-family:Georgia,serif;font-size:clamp(32px,6vw,52px);margin:0 0 8px;color:var(--acc)}
+header p{max-width:560px;margin:0 auto;color:var(--mut);line-height:1.5}
+.install{max-width:720px;margin:24px auto 8px;padding:20px;background:var(--card);border-radius:16px;box-shadow:0 2px 12px #0001}
+.install h2{margin:0 0 10px;font-size:18px}.install ol{margin:0 0 12px;padding-left:20px;line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px;max-width:1200px;margin:24px auto;padding:0 16px}
+.card{background:var(--card);border-radius:16px;overflow:hidden;box-shadow:0 2px 12px #0001;display:flex;flex-direction:column}
+.card video,.soon{width:100%;aspect-ratio:9/16;object-fit:cover;background:#111;display:block}
+.soon{display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;background:linear-gradient(160deg,var(--acc),#2b1014);text-align:center;padding:20px;font-family:Georgia,serif;font-size:22px}.soon small{font-family:sans-serif;font-size:13px;opacity:.7;margin-top:8px}
+.card h3{margin:14px 14px 4px;font-size:17px}.card p{margin:0 14px 10px;color:var(--mut);font-size:14px;line-height:1.45;flex:1}
+.cmd{display:flex;gap:6px;align-items:stretch;margin:0 14px 10px}code{flex:1;font-size:12px;background:#f3ece8;border-radius:8px;padding:8px;word-break:break-word}
+button{border:0;background:var(--acc);color:#fff;border-radius:8px;padding:0 12px;font-weight:600;cursor:pointer;font-size:13px}
+.more{margin:0 14px 14px;font-size:13px;color:var(--acc)}footer{text-align:center;color:var(--mut);font-size:13px;padding:24px}
+@media (max-width:520px){.grid{grid-template-columns:1fr 1fr;gap:12px;padding:0 10px}.card h3{font-size:15px}.cmd{flex-direction:column}button{padding:8px}}
+</style></head><body>
+<header><h1>Formatos Ascenda</h1><p>Formatos de edição de vídeo vertical para usar no Claude. Você escolhe o formato, manda o vídeo, aprova o storyboard e a prévia de 8 segundos, e recebe o vídeo final.</p></header>
+<section class="install"><h2>Como instalar</h2><ol><li>No app do Claude, abra <b>Customize</b> e depois <b>Plugins</b>.</li><li>Clique em <b>Add marketplace</b> e cole o endereço abaixo.</li><li>Clique em <b>Install</b> no plugin <b>formatos-ascenda</b>.</li></ol>
+<div class="cmd"><code>carolinecechinelfontao-arch/formatos-ascenda</code><button data-copy="carolinecechinelfontao-arch/formatos-ascenda">Copiar</button></div>
+<p style="margin:12px 0 6px;color:var(--mut);font-size:14px">No Claude Code (terminal):</p>
+<div class="cmd"><code>/plugin marketplace add carolinecechinelfontao-arch/formatos-ascenda</code><button data-copy="/plugin marketplace add carolinecechinelfontao-arch/formatos-ascenda">Copiar</button></div>
+<div class="cmd"><code>/plugin install formatos-ascenda@formatos-ascenda</code><button data-copy="/plugin install formatos-ascenda@formatos-ascenda">Copiar</button></div></section>
+<main class="grid"><article class="card"><video src="skills/anuncio-caixa-vinho/exemplo.mp4" poster="previews/anuncio-caixa-vinho.gif" muted loop playsinline preload="none" controls></video>
+<h3>Anúncio caixa vinho</h3><p>Anúncio falado para a câmera com títulos serifados em caixa vinho, gancho em duas caixas, legenda branca simples, depoimento em card escuro e b-roll em cima com a pessoa recortada embaixo.</p>
+<div class="cmd"><code>Edite o vídeo [nome do arquivo] no formato anuncio-caixa-vinho.</code><button data-copy="Edite o vídeo [nome do arquivo] no formato anuncio-caixa-vinho.">Copiar</button></div>
+<a class="more" href="https://github.com/carolinecechinelfontao-arch/formatos-ascenda/blob/main/skills/anuncio-caixa-vinho/SKILL.md" target="_blank">Ver instruções</a></article><article class="card"><video src="skills/anuncio-evento-banner/exemplo.mp4" poster="previews/anuncio-evento-banner.gif" muted loop playsinline preload="none" controls></video>
+<h3>Anúncio de evento com banner</h3><p>Começa com a pessoa falando da dor do público (palavras-dor em amarelo, tela dividida, marco de ano), e termina em b-roll do evento com um banner fixo do evento embaixo e o cartaz no final.</p>
+<div class="cmd"><code>Edite o vídeo [nome do arquivo] no formato anuncio-evento-banner.</code><button data-copy="Edite o vídeo [nome do arquivo] no formato anuncio-evento-banner.">Copiar</button></div>
+<a class="more" href="https://github.com/carolinecechinelfontao-arch/formatos-ascenda/blob/main/skills/anuncio-evento-banner/SKILL.md" target="_blank">Ver instruções</a></article><article class="card"><video src="skills/chamada-procura-se/exemplo.mp4" poster="previews/chamada-procura-se.gif" muted loop playsinline preload="none" controls></video>
+<h3>Chamada &quot;Procura-se&quot;</h3><p>Abre com uma faixa colorida &quot;Procura-se [quem] de [cidade]&quot; e a promessa em texto grande, segue em b-roll com legenda central e a marca da turma fixa embaixo, fecha com a pessoa falando e uma cartela de oferta.</p>
+<div class="cmd"><code>Edite o vídeo [nome do arquivo] no formato chamada-procura-se.</code><button data-copy="Edite o vídeo [nome do arquivo] no formato chamada-procura-se.">Copiar</button></div>
+<a class="more" href="https://github.com/carolinecechinelfontao-arch/formatos-ascenda/blob/main/skills/chamada-procura-se/SKILL.md" target="_blank">Ver instruções</a></article><article class="card"><video src="skills/narracao-broll-evento/exemplo.mp4" poster="previews/narracao-broll-evento.gif" muted loop playsinline preload="none" controls></video>
+<h3>Narração sobre b-roll de evento</h3><p>Vídeo inteiro em b-roll de bastidor e prática com a narração por cima, legenda pequena e discreta, banner fixo do evento embaixo e cartaz no final.</p>
+<div class="cmd"><code>Edite o vídeo [nome do arquivo] no formato narracao-broll-evento.</code><button data-copy="Edite o vídeo [nome do arquivo] no formato narracao-broll-evento.">Copiar</button></div>
+<a class="more" href="https://github.com/carolinecechinelfontao-arch/formatos-ascenda/blob/main/skills/narracao-broll-evento/SKILL.md" target="_blank">Ver instruções</a></article><article class="card"><video src="skills/tela-dividida-depoimento/exemplo.mp4" poster="previews/tela-dividida-depoimento.gif" muted loop playsinline preload="none" controls></video>
+<h3>Tela dividida com depoimento</h3><p>Pessoa falando ao ar livre, alternando tela cheia e tela dividida com b-roll em cima, legenda em maiúsculas itálicas na divisória, números grandes, print de conversa com marca-texto e &quot;Clique aqui&quot; no final.</p>
+<div class="cmd"><code>Edite o vídeo [nome do arquivo] no formato tela-dividida-depoimento.</code><button data-copy="Edite o vídeo [nome do arquivo] no formato tela-dividida-depoimento.">Copiar</button></div>
+<a class="more" href="https://github.com/carolinecechinelfontao-arch/formatos-ascenda/blob/main/skills/tela-dividida-depoimento/SKILL.md" target="_blank">Ver instruções</a></article><article class="card"><video src="skills/vlog-dia-comigo/exemplo.mp4" poster="previews/vlog-dia-comigo.gif" muted loop playsinline preload="none" controls></video>
+<h3>Vlog &quot;1 dia comigo&quot;</h3><p>Formato &quot;1 dia comigo&quot; do Ricardo (padrão aprovado no vlog ENEC Roma). Gancho escrito no céu, legendas palavra a palavra com brilho, cortes rápidos com zoom lento, só voz e efeitos.</p>
+<div class="cmd"><code>Edite o vídeo [nome do arquivo] no formato vlog-dia-comigo.</code><button data-copy="Edite o vídeo [nome do arquivo] no formato vlog-dia-comigo.">Copiar</button></div>
+<a class="more" href="https://github.com/carolinecechinelfontao-arch/formatos-ascenda/blob/main/skills/vlog-dia-comigo/SKILL.md" target="_blank">Ver instruções</a></article><article class="card"><video src="skills/mapa-mental/exemplo.mp4" poster="previews/mapa-mental.gif" muted loop playsinline preload="none" controls></video>
+<h3>Mapa mental</h3><p>Enquanto a pessoa fala, um resumo desenhado à mão aparece acima da cabeça, em letra de mão, com as palavras-chave em amarelo.</p>
+<div class="cmd"><code>Edite o vídeo [nome do arquivo] no formato mapa-mental.</code><button data-copy="Edite o vídeo [nome do arquivo] no formato mapa-mental.">Copiar</button></div>
+<a class="more" href="https://github.com/carolinecechinelfontao-arch/formatos-ascenda/blob/main/skills/mapa-mental/SKILL.md" target="_blank">Ver instruções</a></article><article class="card"><video src="skills/vsl-ugc-ritmo/exemplo.mp4" poster="previews/vsl-ugc-ritmo.gif" muted loop playsinline preload="none" controls></video>
+<h3>Formato VSL UGC com ritmo</h3><p>Formato de edição &quot;VSL UGC com ritmo&quot; — vídeo vertical falado, cortes a cada ~1s no gancho, legenda palavra a palavra, números em lilás circulados, letra de mão amarela, figurinhas de meme, prints de prova e tela dividida.</p>
+<div class="cmd"><code>Edite o vídeo [nome do arquivo] no formato vsl-ugc-ritmo.</code><button data-copy="Edite o vídeo [nome do arquivo] no formato vsl-ugc-ritmo.">Copiar</button></div>
+<a class="more" href="https://github.com/carolinecechinelfontao-arch/formatos-ascenda/blob/main/skills/vsl-ugc-ritmo/SKILL.md" target="_blank">Ver instruções</a></article><article class="card"><div class="soon"><span>Tela verde</span><small>exemplo em breve</small></div>
+<h3>Tela verde</h3><p>Você recortado do fundo na parte de baixo da tela, e atrás, em tela cheia, a notícia, o print ou a foto do assunto.</p>
+<div class="cmd"><code>Edite o vídeo [nome do arquivo] no formato tela-verde.</code><button data-copy="Edite o vídeo [nome do arquivo] no formato tela-verde.">Copiar</button></div>
+<a class="more" href="https://github.com/carolinecechinelfontao-arch/formatos-ascenda/blob/main/skills/tela-verde/SKILL.md" target="_blank">Ver instruções</a></article><article class="card"><div class="soon"><span>Tela dividida</span><small>exemplo em breve</small></div>
+<h3>Tela dividida</h3><p>Metade de cima com a notícia, print ou outro vídeo; metade de baixo com você comentando; legenda sobre a linha do meio.</p>
+<div class="cmd"><code>Edite o vídeo [nome do arquivo] no formato tela-dividida.</code><button data-copy="Edite o vídeo [nome do arquivo] no formato tela-dividida.">Copiar</button></div>
+<a class="more" href="https://github.com/carolinecechinelfontao-arch/formatos-ascenda/blob/main/skills/tela-dividida/SKILL.md" target="_blank">Ver instruções</a></article><article class="card"><div class="soon"><span>Vlog narrado</span><small>exemplo em breve</small></div>
+<h3>Vlog narrado</h3><p>A narração conduz o vídeo e cenas curtas do dia passam por cima, mudas; quando a pessoa fala para a câmera, o som dela volta.</p>
+<div class="cmd"><code>Edite o vídeo [nome do arquivo] no formato vlog-narrado.</code><button data-copy="Edite o vídeo [nome do arquivo] no formato vlog-narrado.">Copiar</button></div>
+<a class="more" href="https://github.com/carolinecechinelfontao-arch/formatos-ascenda/blob/main/skills/vlog-narrado/SKILL.md" target="_blank">Ver instruções</a></article></main>
+<footer>Toque no vídeo para assistir. Copie o comando e troque o nome do arquivo.</footer>
+<script>
+document.querySelectorAll('button[data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.copy)}catch(e){const t=document.createElement('textarea');t.value=b.dataset.copy;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove()}b.textContent='Copiado!';setTimeout(()=>b.textContent='Copiar',1500)});
+document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>{v.muted=false;document.querySelectorAll('video').forEach(o=>{if(o!==v)o.pause()})}));
+</script></body></html>
