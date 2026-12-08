@@ -1,6 +1,6 @@
 # Formatos Ricardo
 
-Formatos de edição de vídeo vertical do Ricardo Nicoletti, prontos para usar no Claude. Cada formato é uma skill: você manda o vídeo, recebe o storyboard, depois uma prévia de 8 segundos, e só então o vídeo final.
+Formatos de edição de vídeo vertical do Ricardo Nicoletti, prontos para usar no Claude. Cada formato é uma skill (pasta em `skills/`, com o `SKILL.md` e, quando houver, um `exemplo.mp4`): você manda o vídeo, recebe o storyboard, depois uma prévia de 8 segundos, e só então o vídeo final.
 
 ## Como instalar
 
@@ -24,6 +24,11 @@ Enquanto o repositório for privado, só quem tiver acesso a ele no GitHub conse
 | `vlog-narrado` | Sua narração conduz; cenas curtas e mudas passam por cima. |
 | `vlog-dia-comigo` | Gancho escrito no céu, legenda com brilho, cortes rápidos, só voz e efeitos. |
 | `mapa-mental` | Resumo desenhado à mão acima da sua cabeça, palavras-chave em amarelo. |
+| `anuncio-caixa-vinho` | Anúncio falado com títulos serifados em caixa vinho, depoimento em card e b-roll com você recortado. |
+| `anuncio-evento-banner` | Dor em amarelo, tela dividida, marco de ano e b-roll do evento com banner fixo embaixo. |
+| `chamada-procura-se` | Faixa "Procura-se ... de [cidade]", b-roll com a marca fixa embaixo e cartela com botão de vaga. |
+| `narracao-broll-evento` | Só b-roll do evento com sua narração, legenda discreta e banner fixo. |
+| `tela-dividida-depoimento` | Tela dividida com legenda itálica na divisória, números grandes e print de conversa com marca-texto. |
 | `vsl-ugc-ritmo` | VSL vertical com cortes rápidos, legenda palavra a palavra, números em lilás e figurinhas. |
 
 ## Como pedir
