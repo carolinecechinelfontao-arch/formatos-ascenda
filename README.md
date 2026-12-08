@@ -1,16 +1,16 @@
-# Formatos Ricardo
+# Formatos Ascenda
 
 Formatos de edição de vídeo vertical do Ricardo Nicoletti, prontos para usar no Claude. Cada formato é uma skill (pasta em `skills/`, com o `SKILL.md` e, quando houver, um `exemplo.mp4`): você manda o vídeo, recebe o storyboard, depois uma prévia de 8 segundos, e só então o vídeo final.
 
 ## Como instalar
 
-**No app do Claude:** Customize > Plugins > Add marketplace > cole `ricardonicoletti10-blip/formatos-ricardo` > Install.
+**No app do Claude:** Customize > Plugins > Add marketplace > cole `carolinecechinelfontao-arch/formatos-ascenda` > Install.
 
 **No Claude Code (terminal):**
 
 ```
-/plugin marketplace add ricardonicoletti10-blip/formatos-ricardo
-/plugin install formatos-ricardo@formatos-ricardo
+/plugin marketplace add carolinecechinelfontao-arch/formatos-ascenda
+/plugin install formatos-ascenda@formatos-ascenda
 ```
 
 Enquanto o repositório for privado, só quem tiver acesso a ele no GitHub consegue instalar.

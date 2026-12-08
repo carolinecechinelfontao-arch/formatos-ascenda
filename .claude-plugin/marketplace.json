@@ -1,9 +1,9 @@
 {
-  "name": "formatos-ricardo",
+  "name": "formatos-ascenda",
   "owner": { "name": "Ricardo Nicoletti" },
   "plugins": [
     {
-      "name": "formatos-ricardo",
+      "name": "formatos-ascenda",
       "source": "./",
       "description": "Formatos de edição de vídeo vertical do Ricardo Nicoletti para o Claude."
     }
